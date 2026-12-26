@@ -18,6 +18,11 @@ By **Neon Summers**. Free and open source (GPL-3.0).
 **Try it first in your browser:** open the [FM-1 emulator](https://joakimeriksson.github.io/fm1-emu), load
 `neon.fwsc` and press Start.
 
+## Manual
+
+The [user manual](docs/MANUAL.md) covers the controls, sounds, songwriting tools, sequencer, songs, MIDI and
+troubleshooting.
+
 ## Sounds
 
 The preset list is organised by what a sound does: **BASS, LEAD, PAD, ARP, KEY, DRUMS**, each tagged in its own
